@@ -4,6 +4,8 @@ What does the algorithm see when it looks at me? This is the interactive site fo
 
 **[Explore the live study →](https://digital-wellness-through-data.vercel.app)** · [Case study on sarakay.me](https://sarakay.me/case-studies/digital-wellness-through-data.html)
 
+![The live study: the title page, and the YouTube chapter's chart sorting 4,500 saved videos into entertainment, music and information](docs/screenshot.jpg)
+
 Screen time tells you how much you consumed, not what. So I pulled my official exports (26,720 liked tweets, 4,571 saved YouTube videos, 500+ LinkedIn connections) and asked what they say about me.
 
 ## Chapters
